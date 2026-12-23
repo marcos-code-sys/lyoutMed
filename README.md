@@ -2,7 +2,7 @@
 
 Sistema web full stack de autenticação (**login**, **cadastro**, **redefinição de senha** e **painel protegido por sessão**), construído com **PHP 8**, **Firebird SQL** e interface responsiva com suporte a tema claro/escuro.
 
-> **Demo online:** [suporteti.webmedsoft.com.br](https://suporteti.webmedsoft.com.br/) · **Espelho GitHub Pages:** [marcos-code-sys.github.io/lyoutMed](https://marcos-code-sys.github.io/lyoutMed/)
+> **Demo online:** [marcos-code-sys.github.io/lyoutMed](https://marcos-code-sys.github.io/lyoutMed/) (demonstração das telas, sem banco de dados)
 
 ## Arquitetura e Tecnologias
 
