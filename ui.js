@@ -147,7 +147,7 @@
         const res = await fetch(form.getAttribute("action"), { method: "POST", body: new FormData(form), signal: AbortSignal.timeout(15000) });
         if (!res.ok) throw new Error(res.status);
         const url = new URL(res.url);
-        if (url.pathname.endsWith("painel.php")) {
+        if (url.pathname.endsWith("painel.html")) {
           try { sessionStorage.setItem("lyoutmed-start", Date.now()); } catch {}
           monitor.className = "monitor is-success";
           return location.assign(url);
@@ -202,7 +202,7 @@
     setInterval(tick, 1000);
 
     /* Sair pede um segundo clique para evitar saída acidental */
-    const out = $('a[href="logout.php"]'), original = out.innerHTML;
+    const out = $('a[href="sair.html"]'), original = out.innerHTML;
     out.addEventListener("click", (e) => {
       if (out.classList.contains("is-confirm")) return;
       e.preventDefault();

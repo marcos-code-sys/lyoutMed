@@ -520,13 +520,13 @@ a:hover {
   margin-top: 14px;
 }
 
-a[href="redefinir.php"] {
+a[href="redefinir.html"] {
   color: var(--text-secondary);
   font-size: 0.87rem;
   font-weight: 500;
 }
 
-a[href="redefinir.php"]:hover {
+a[href="redefinir.html"]:hover {
   color: var(--brand);
   text-decoration: underline;
 }
@@ -549,7 +549,7 @@ a[href="redefinir.php"]:hover {
   background: var(--border);
 }
 
-a[href="cadastro.php"],
+a[href="cadastro.html"],
 a[href="index.html"] {
   display: inline-flex;
   align-items: center;
@@ -565,7 +565,7 @@ a[href="index.html"] {
   transition: background-color var(--transition), border-color var(--transition), color var(--transition), transform var(--transition);
 }
 
-a[href="cadastro.php"]:hover,
+a[href="cadastro.html"]:hover,
 a[href="index.html"]:hover {
   background: var(--brand-light);
   border-color: var(--brand);
@@ -671,7 +671,7 @@ a[href="index.html"]:hover {
   color: var(--text-primary);
 }
 
-a[href="logout.php"] {
+a[href="sair.html"] {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -687,7 +687,7 @@ a[href="logout.php"] {
   transition: transform var(--transition), box-shadow var(--transition), filter var(--transition);
 }
 
-a[href="logout.php"]:hover {
+a[href="sair.html"]:hover {
   color: #ffffff;
   background: linear-gradient(135deg, #b02525 0%, #c92a2a 100%);
   transform: translateY(-2px);

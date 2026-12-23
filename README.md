@@ -12,3 +12,9 @@ Sistema web full stack de autenticacao (login, cadastro, redefinicao de senha e 
 2. Ajuste o caminho do arquivo `.fdb` em `index.php`, `cadastro.php` e `redefinir.php` se necessario.
 3. No terminal, dentro da pasta do projeto, execute: `php -S localhost:8000`
 4. Acesse `http://localhost:8000/index.html`.
+
+
+## Estrutura
+
+- Raiz: demonstração das telas para o GitHub Pages (sem banco de dados).
+- `sistema-php/`: sistema real; rode em um servidor com PHP e Firebird.

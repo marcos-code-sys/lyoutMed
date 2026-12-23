@@ -6,6 +6,7 @@
   <title>Login — lyoutMed</title>
   <script>try{var t=localStorage.getItem("lyoutmed-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}</script>
   <link rel="stylesheet" href="style.css" />
+  <script src="demo.js" defer></script>
   <script src="ui.js" defer></script>
 </head>
 <body>
@@ -56,14 +57,15 @@
     </form>
 
     <p class="form-aux">
-      <a href="redefinir.php">Esqueci minha senha</a>
+      <a href="redefinir.html">Esqueci minha senha</a>
     </p>
 
     <div class="divider">ou</div>
 
     <p>
-      <a href="cadastro.php">Criar conta</a>
+      <a href="cadastro.html">Criar conta</a>
     </p>
   </div>
+  <p style="position:fixed;bottom:4px;left:0;right:0;font-size:.75rem">Demonstração: os dados ficam só neste navegador. Não use uma senha real.</p>
 </body>
 </html>
