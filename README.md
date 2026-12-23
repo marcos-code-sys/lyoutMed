@@ -4,7 +4,7 @@ Sistema web full stack de autenticação (**login**, **cadastro**, **redefiniç�
 
 > **Demo online:** [suporteti.webmedsoft.com.br](https://suporteti.webmedsoft.com.br/) · **Espelho GitHub Pages:** [marcos-code-sys.github.io/lyoutMed](https://marcos-code-sys.github.io/lyoutMed/)
 
-## Arquitetura & Tecnologias
+## Arquitetura e Tecnologias
 
 | Camada | Stack | Destaques |
 | :--- | :--- | :--- |
@@ -22,19 +22,22 @@ lyoutMed/
 ├── painel.html         # Painel demonstrativo
 ├── sair.html           # Encerramento demonstrativo
 ├── demo.js             # Simulação local (localStorage)
-├── style.css           # Design system compartilhado
+├── style.css           # Design system da demo
 ├── ui.js               # Microinterações e tema claro/escuro
 └── sistema-php/        # Aplicação real (PHP 8 + PDO + Firebird + database.sql)
-Como Executar Localmente
-Crie um banco Firebird (ex.: C:\Projetos\Sistema\dados\banco.fdb) e execute o script database.sql dentro de sistema-php/.
+```
 
-Confira o caminho do .fdb em index.php, cadastro.php e redefinir.php para que todos apontem para o mesmo banco.
+## Como executar localmente
 
-No terminal, dentro de sistema-php/, suba o servidor embutido:
+É necessário ter o PHP 8 com a extensão `pdo_firebird` habilitada e um servidor Firebird em execução.
 
-Bash
-php -S localhost:8000
-Acesse http://localhost:8000/index.html.
+1. Crie um banco Firebird (ex.: `C:\Projetos\Sistema\dados\banco.fdb`) e execute o script `sistema-php/database.sql`.
+2. Confira o caminho do `.fdb` em `index.php`, `cadastro.php` e `redefinir.php` para que todos apontem para o mesmo banco.
+3. No terminal, entre na pasta do sistema e suba o servidor embutido:
 
-Observação de Segurança
-A raiz do repositório serve apenas a demonstração estática no GitHub Pages (sem expor execução de .php). Em ambientes de produção, mova credenciais como SYSDBA para variáveis de ambiente (.env) fora do controle de versão.
+   ```bash
+   cd sistema-php
+   php -S localhost:8000
+   ```
+
+4. Acesse `http://localhost:8000/index.html`.
