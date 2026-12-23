@@ -25,3 +25,16 @@ lyoutMed/
 ├── style.css           # Design system compartilhado
 ├── ui.js               # Microinterações e tema claro/escuro
 └── sistema-php/        # Aplicação real (PHP 8 + PDO + Firebird + database.sql)
+Como Executar Localmente
+Crie um banco Firebird (ex.: C:\Projetos\Sistema\dados\banco.fdb) e execute o script database.sql dentro de sistema-php/.
+
+Confira o caminho do .fdb em index.php, cadastro.php e redefinir.php para que todos apontem para o mesmo banco.
+
+No terminal, dentro de sistema-php/, suba o servidor embutido:
+
+Bash
+php -S localhost:8000
+Acesse http://localhost:8000/index.html.
+
+Observação de Segurança
+A raiz do repositório serve apenas a demonstração estática no GitHub Pages (sem expor execução de .php). Em ambientes de produção, mova credenciais como SYSDBA para variáveis de ambiente (.env) fora do controle de versão.
